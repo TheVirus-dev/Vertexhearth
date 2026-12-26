@@ -1,0 +1,72 @@
+# Änderungen
+
+## 3.10.1
+- Doppelklick auf ein Board schließt jetzt das Startfenster und zeigt das Board
+
+## 3.10
+- Tag und Nacht nur noch mit Sonne und Mond, Knopf aus der Werkzeugleiste entfernt
+
+## 3.9
+- Feedback unter Hilfe: Problem melden oder Vorschlag schicken, auch per E-Mail
+
+## 3.8
+- Große Texturen: schnelle Vorschaubilder, im Windows-Programm auch nur verknüpfen
+- Setup-Datei: Startmenü und Doppelklick auf .meshboard-Dateien
+- Updates mit einem Klick installieren
+- Problem melden unter Hilfe
+
+## 3.7
+- Willkommens-Tutorial, das die wichtigsten Funktionen erklärt
+
+## 3.6
+- Eigene Ansicht für iPhone und Android
+- Zoomen mit zwei Fingern, Öffnen durch Doppeltippen
+
+## 3.5
+- Zahnrad für die Einstellungen
+- Tag und Nacht als Umschalter
+
+## 3.4
+- Viel weiter herauszoomen (bis 1 %)
+- Auch das letzte Board lässt sich schließen
+- Startfenster mit ✕ und kleinerem Vorschaubild
+
+## 3.3
+- Startfenster zeigt eine echte Miniatur deines Boards
+- Öffnen mit Dateisuche direkt im Startfenster
+- Backup laden, Tastenbefehle und Neuigkeiten rechts im Startfenster
+
+## 3.2
+- Neues Startfenster mit Vorschau und zuletzt geöffneten Boards
+- Vorlagen legen passende Ordner an
+- Benutzerdefiniert: Software, Kacheln und Ordner selbst wählen
+
+## 3.1
+- Referenzfenster (Alt+R): Bilder bleiben über deiner 3D-Software
+- Spiegeln, Graustufen und im Windows-Programm Deckkraft
+
+## 3.0
+- Textfelder mit Schriftart, Größe und Formatierung
+- Kacheln und Ordner kopieren und einfügen (Strg+C, Strg+V)
+- Tag und Nacht unten links umschalten
+- Neues Projekt ersetzt das unberührte Startboard
+- Fenster „Was ist neu“ und Update-Hinweis
+
+## 2.9
+- Boards als echte Dateien speichern und öffnen
+- Automatische Sicherungen im Windows-Programm
+
+## 2.8
+- Mehrere Timelines, Meilensteine, Abhängigkeiten
+- Freie Tage und Export als Bild oder PDF
+
+## 2.7
+- Timeline
+- Kacheln automatisch anordnen
+
+## 2.6
+- Zeichnen auf dem Board, Banner, mehrere Personen pro Kachel
+
+## 2.5
+- Textur-Stapel mit Map-Typen und Download
+

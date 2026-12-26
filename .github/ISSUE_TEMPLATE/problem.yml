@@ -1,0 +1,18 @@
+name: Problem / Bug
+description: Etwas funktioniert nicht. Something is broken.
+title: "Problem: "
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: Was ist passiert? / What happened?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Wie lässt es sich wiederholen? / Steps to reproduce
+  - type: textarea
+    attributes:
+      label: Bericht aus Meshboard / Report
+      description: "Hilfe → Feedback → Kopieren"
+      render: text
