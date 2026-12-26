@@ -7,3 +7,4 @@ Tag-Nacht-Schalter neu: Sonne und Mond im Schalter.
 Behoben: Lücke in der Verbindung von der Hauptkachel zu einer Kachel.
 Neu: Meshboard heißt jetzt Vertexhearth und hat ein neues Logo. Boards und Einstellungen bleiben erhalten.
 Neu: Rechte Leiste mit Raster, Text und Farbkreis zum Anpinnen.
+Neu: Farbpinsel, Sperren, mehr Texteinstellungen und eine neue obere Werkzeugleiste.

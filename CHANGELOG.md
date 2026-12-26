@@ -1,5 +1,11 @@
 # Änderungen
 
+## 3.13.0
+- T legt direkt ein Textfeld an; neue Texteinstellungen (Abstände, Ecken, Hintergrund, Rahmen, Schatten, Blocksatz, Hoch/Tief, Einzug)
+- Farbpinsel und Radierer: Farbe wählen und Elemente anklicken
+- Kacheln, Bereiche, Ordner, Bilder und Texte gegen Verschieben sperren
+- Neue obere Werkzeugleiste mit Zoom-Regler und Ansicht-Menü; doppelte Knöpfe entfernt
+
 ## 3.12.6
 - Rechte Leiste mit Raster, Text und Farbkreis zum Anpinnen
 - Rastergröße frei von 4 bis 96 px; Umschalt + Pfeiltasten verschieben um 1 px
