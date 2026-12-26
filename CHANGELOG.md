@@ -1,5 +1,8 @@
 # Änderungen
 
+## 3.12.4
+- Feedback direkt aus der App senden (über Web3Forms)
+
 ## 3.12.3
 - Schalter linksbündig, App-Info unter den Einstellungen, Team-Fenster durchsichtig
 

@@ -1,3 +1,4 @@
+Neu: Feedback lässt sich direkt aus der App senden.
 Schalter linksbündig, kurze App-Info unter den Einstellungen, Team-Fenster durchsichtig.
 Tag-Nacht-Schalter neu: Sonne und Mond im Schalter.
 Behoben: Lücke in der Verbindung von der Hauptkachel zu einer Kachel.

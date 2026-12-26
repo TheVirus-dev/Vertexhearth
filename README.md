@@ -68,7 +68,9 @@ Plan the whole asset in one place, from the first reference to the final deliver
 
 ## Feedback
 
-Found a bug or have an idea? Open an [issue](../../issues/new/choose).
+Found a bug or have an idea? Use **Help → Feedback → Send** in the app, or open an [issue](../../issues/new/choose).
+
+"Send" delivers your text, plus a short technical report for problems, to the developer via [Web3Forms](https://web3forms.com). No board images, titles or file names are included.
 
 ## Status
 
