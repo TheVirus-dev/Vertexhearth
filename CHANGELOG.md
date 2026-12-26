@@ -1,5 +1,8 @@
 # Änderungen
 
+## 3.12.2
+- Tag-Nacht-Schalter neu: Sonne und Mond im Schalter
+
 ## 3.12.1
 - Lücke in der Verbindung von der Hauptkachel behoben
 
