@@ -1,12 +1,12 @@
 {
  "name": "meshboard",
  "productName": "Vertexhearth",
- "version": "3.12.5",
+ "version": "3.12.6",
  "description": "Workflow-Board für 3D",
  "author": "Vertexhearth",
  "main": "src/main.js",
  "build": {
-  "copyright": "Copyright © 2026 TheVirus. All Rights Reserved.",
+  "copyright": "Copyright © 2026 The_Virus. All Rights Reserved.",
     "appId": "app.meshboard.desktop",
   "files": [
    "src/**/*",

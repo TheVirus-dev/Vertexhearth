@@ -1,5 +1,8 @@
 # Änderungen
 
+## 3.12.6
+- Name im Copyright-Vermerk geändert
+
 ## 3.12.5
 - Copyright-Vermerk in der Statusleiste und im README
 
