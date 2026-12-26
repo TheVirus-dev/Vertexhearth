@@ -88,3 +88,7 @@ Vertexhearth ist ein kostenloses Workflow-Board für 3D, Texturen und Zeichnen. 
 - **Sprache:** Deutsch und Englisch, umschaltbar in den Einstellungen.
 
 Hinweise zum Bauen stehen in [BUILD.md](BUILD.md).
+
+## Copyright
+
+© 2026 TheVirus. All rights reserved.
