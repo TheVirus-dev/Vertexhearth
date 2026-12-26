@@ -1,5 +1,8 @@
 # Änderungen
 
+## 3.12.1
+- Lücke in der Verbindung von der Hauptkachel behoben
+
 ## 3.12
 - Neuer Name Vertexhearth (früher Meshboard) und neues Logo
 
