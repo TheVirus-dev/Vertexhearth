@@ -1,6 +1,9 @@
 # Änderungen
 
 ## 3.12.6
+- Verbindungen per Klick umfärben oder löschen, auch mit eigenen Farben aus dem Farbkreis
+- Banner: Textgröße, Ausrichtung und eigenes Bild direkt auf dem Banner
+- Status bleibt auch bei eingefärbten Kacheln sichtbar
 - Name im Copyright-Vermerk geändert
 
 ## 3.12.5

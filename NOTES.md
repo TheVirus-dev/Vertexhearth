@@ -1,3 +1,4 @@
+Neu: Eigene Farben für Verbindungen, mehr Möglichkeiten beim Banner, Status auch bei farbigen Kacheln sichtbar.
 Neu: Name im Copyright-Vermerk geändert.
 Neu: Copyright-Vermerk unten in der Statusleiste.
 Neu: Feedback lässt sich direkt aus der App senden.
