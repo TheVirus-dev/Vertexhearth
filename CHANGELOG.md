@@ -1,5 +1,8 @@
 # Änderungen
 
+## 3.11
+- Statusleiste unten: FPS, Dateigröße und Anzahl live
+
 ## 3.10.4
 - Referenzfenster auf Alt+V, Timeline auf Alt+D (Konflikt mit der NVIDIA-Einblendung)
 
