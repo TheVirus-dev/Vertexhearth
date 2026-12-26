@@ -1,4 +1,4 @@
-Neu: Copyright-Vermerk in der App-Info.
+Neu: Copyright-Vermerk unten in der Statusleiste.
 Neu: Feedback lässt sich direkt aus der App senden.
 Schalter linksbündig, kurze App-Info unter den Einstellungen, Team-Fenster durchsichtig.
 Tag-Nacht-Schalter neu: Sonne und Mond im Schalter.

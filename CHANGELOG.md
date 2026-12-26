@@ -1,7 +1,7 @@
 # Änderungen
 
 ## 3.12.5
-- Copyright-Vermerk in der App-Info und im README
+- Copyright-Vermerk in der Statusleiste und im README
 
 ## 3.12.4
 - Feedback direkt aus der App senden (über Web3Forms)
