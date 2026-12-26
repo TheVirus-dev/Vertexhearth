@@ -6,7 +6,7 @@
  "author": "Vertexhearth",
  "main": "src/main.js",
  "build": {
-  "copyright": "© 2026 TheVirus",
+  "copyright": "Copyright © 2026 TheVirus. All Rights Reserved.",
     "appId": "app.meshboard.desktop",
   "files": [
    "src/**/*",

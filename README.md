@@ -91,4 +91,4 @@ Hinweise zum Bauen stehen in [BUILD.md](BUILD.md).
 
 ## Copyright
 
-© 2026 TheVirus. All rights reserved.
+Copyright © 2026 TheVirus. All Rights Reserved.
