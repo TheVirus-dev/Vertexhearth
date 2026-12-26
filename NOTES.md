@@ -1,3 +1,4 @@
+Setup mit Sprachauswahl (Deutsch/Englisch) und Haken für den Startmenü-Eintrag.
 Das Setup fragt jetzt nach Desktop-Symbol und Anleitung.
 Doppelklick auf ein Board zeigt jetzt direkt das Board.
 

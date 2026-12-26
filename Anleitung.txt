@@ -17,9 +17,3 @@ Speichern
 
 Probleme und Ideen
   Hilfe > Feedback
-
-------------------------------------------------------------
-ENGLISH
-  The tutorial explains the main functions on first start (Help > Tutorial).
-  Add tiles with Alt+E, connect them with "+", drag images into the board.
-  Ctrl+S saves a .meshboard file. Report problems under Help > Feedback.

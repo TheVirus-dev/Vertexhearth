@@ -1,7 +1,7 @@
 {
  "name": "meshboard",
  "productName": "Meshboard",
- "version": "3.10.2",
+ "version": "3.10.3",
  "description": "Workflow-Board für 3D",
  "author": "Meshboard",
  "main": "src/main.js",
@@ -42,7 +42,13 @@
    "artifactName": "Meshboard-Setup-${version}.exe",
    "shortcutName": "Meshboard",
    "perMachine": false,
-   "createDesktopShortcut": false
+   "createDesktopShortcut": false,
+   "createStartMenuShortcut": false,
+   "displayLanguageSelector": true,
+   "installerLanguages": [
+    "de_DE",
+    "en_US"
+   ]
   },
   "fileAssociations": [
    {
@@ -56,6 +62,10 @@
    {
     "from": "Anleitung.txt",
     "to": "Anleitung.txt"
+   },
+   {
+    "from": "Readme.txt",
+    "to": "Readme.txt"
    }
   ]
  },

@@ -1,5 +1,8 @@
 # Änderungen
 
+## 3.10.3
+- Setup mit Sprachauswahl und Haken für den Startmenü-Eintrag
+
 ## 3.10.2
 - Setup fragt nach Desktop-Symbol und Anleitung
 

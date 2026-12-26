@@ -11,7 +11,9 @@ else app.whenReady().then(()=>{
   main=new BrowserWindow({width:1440,height:900,minWidth:900,minHeight:600,show:false,icon,title:'Meshboard',backgroundColor:'#05070b',webPreferences:{preload:path.join(__dirname,'preload.js'),contextIsolation:true,sandbox:true,nodeIntegration:false}});
   const wait=new Promise(r=>setTimeout(r,2600));
   const ready=new Promise(r=>main.once('ready-to-show',r));
-  main.loadFile(path.join(__dirname,'index.html'),{query:{app:'1'}});
+  // Sprache aus dem Setup als Vorgabe
+  let lang='de';try{if(require('fs').readFileSync(path.join(path.dirname(process.execPath),'lang.txt'),'utf8').trim()==='en')lang='en'}catch(e){}
+  main.loadFile(path.join(__dirname,'index.html'),{query:{app:'1',lang}});
   Promise.all([wait,ready]).then(()=>{main.maximize();main.show();if(!splash.isDestroyed())splash.close()});
   let ref;
   ipcMain.on('ref:opacity',(_,v)=>{if(ref&&!ref.isDestroyed())ref.setOpacity(Math.min(1,Math.max(.3,Number(v)||1)))});
