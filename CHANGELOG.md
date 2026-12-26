@@ -1,5 +1,8 @@
 # Änderungen
 
+## 3.12.3
+- Schalter linksbündig, App-Info unter den Einstellungen, Team-Fenster durchsichtig
+
 ## 3.12.2
 - Tag-Nacht-Schalter neu: Sonne und Mond im Schalter
 
