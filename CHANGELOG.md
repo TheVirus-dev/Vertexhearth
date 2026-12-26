@@ -1,5 +1,8 @@
 # Änderungen
 
+## 3.10.2
+- Setup fragt nach Desktop-Symbol und Anleitung
+
 ## 3.10.1
 - Doppelklick auf ein Board schließt jetzt das Startfenster und zeigt das Board
 

@@ -1,0 +1,25 @@
+﻿MESHBOARD - KURZE ANLEITUNG
+
+Erste Schritte
+  Beim ersten Start erklärt das Tutorial die wichtigsten Funktionen.
+  Du findest es später unter Hilfe > Tutorial.
+
+Arbeiten
+  Kachel anlegen:        links unter "Einfügen", Alt+E oder Strg+K
+  Kacheln verbinden:     über das "+" am Rand einer Kachel
+  Bilder einfügen:       vom Explorer ins Board ziehen
+  Referenzfenster:       Alt+R, bleibt über deiner 3D-Software
+  Suchen:                Alt+Q
+
+Speichern
+  Strg+S speichert das Board als .meshboard-Datei.
+  Ein Doppelklick auf die Datei öffnet Meshboard.
+
+Probleme und Ideen
+  Hilfe > Feedback
+
+------------------------------------------------------------
+ENGLISH
+  The tutorial explains the main functions on first start (Help > Tutorial).
+  Add tiles with Alt+E, connect them with "+", drag images into the board.
+  Ctrl+S saves a .meshboard file. Report problems under Help > Feedback.
