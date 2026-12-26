@@ -13,6 +13,6 @@ body:
       label: Wie lässt es sich wiederholen? / Steps to reproduce
   - type: textarea
     attributes:
-      label: Bericht aus Meshboard / Report
+      label: Bericht aus Vertexhearth / Report
       description: "Hilfe → Feedback → Kopieren"
       render: text
