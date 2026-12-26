@@ -1,3 +1,4 @@
+Referenzfenster jetzt Alt+V, Timeline Alt+D (Alt+R und Alt+Z belegt die NVIDIA-Einblendung).
 Setup mit Sprachauswahl (Deutsch/Englisch) und Haken für den Startmenü-Eintrag.
 Das Setup fragt jetzt nach Desktop-Symbol und Anleitung.
 Doppelklick auf ein Board zeigt jetzt direkt das Board.

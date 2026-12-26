@@ -8,7 +8,7 @@ Arbeiten
   Kachel anlegen:        links unter "Einfügen", Alt+E oder Strg+K
   Kacheln verbinden:     über das "+" am Rand einer Kachel
   Bilder einfügen:       vom Explorer ins Board ziehen
-  Referenzfenster:       Alt+R, bleibt über deiner 3D-Software
+  Referenzfenster:       Alt+V, bleibt über deiner 3D-Software
   Suchen:                Alt+Q
 
 Speichern

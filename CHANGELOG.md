@@ -1,5 +1,8 @@
 # Änderungen
 
+## 3.10.4
+- Referenzfenster auf Alt+V, Timeline auf Alt+D (Konflikt mit der NVIDIA-Einblendung)
+
 ## 3.10.3
 - Setup mit Sprachauswahl und Haken für den Startmenü-Eintrag
 

@@ -8,7 +8,7 @@ Working
   Add a tile:          "Insert" on the left, Alt+E or Ctrl+K
   Connect tiles:       use the "+" at the edge of a tile
   Add images:          drag them from Explorer into the board
-  Reference window:    Alt+R, stays on top of your 3D software
+  Reference window:    Alt+V, stays on top of your 3D software
   Search:              Alt+Q
 
 Saving
