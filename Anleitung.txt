@@ -1,4 +1,4 @@
-﻿MESHBOARD - KURZE ANLEITUNG
+﻿VERTEXHEARTH - KURZE ANLEITUNG
 
 Erste Schritte
   Beim ersten Start erklärt das Tutorial die wichtigsten Funktionen.
@@ -13,7 +13,7 @@ Arbeiten
 
 Speichern
   Strg+S speichert das Board als .meshboard-Datei.
-  Ein Doppelklick auf die Datei öffnet Meshboard.
+  Ein Doppelklick auf die Datei öffnet Vertexhearth.
 
 Probleme und Ideen
   Hilfe > Feedback

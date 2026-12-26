@@ -1,6 +1,6 @@
 // Board-Dateien lesen und schreiben. Geschrieben wird nur in Dateien, die der Nutzer selbst gewählt hat.
 const{app,dialog,ipcMain,shell,net}=require('electron'),crypto=require('crypto'),fs=require('fs'),path=require('path');
-const FILTERS=[{name:'Meshboard-Board',extensions:['meshboard']},{name:'Alle Dateien',extensions:['*']}];
+const FILTERS=[{name:'Vertexhearth-Board',extensions:['meshboard']},{name:'Alle Dateien',extensions:['*']}];
 const listFile=()=>path.join(app.getPath('userData'),'dateien.json');
 const backupDir=()=>path.join(app.getPath('userData'),'Sicherungen');
 let approved;
@@ -46,11 +46,11 @@ function register(getWindow){
   ipcMain.handle('update:install',async(_,url,sha,version)=>{
     let u;try{u=new URL(String(url))}catch(e){return{error:true}}
     if(u.protocol!=='https:'||!/\.exe$/i.test(u.pathname)||!/^[0-9a-f]{64}$/i.test(sha)||!/^[\d.]+$/.test(version))return{error:true};
-    const ask=await dialog.showMessageBox(getWindow(),{type:'question',buttons:['Installieren','Abbrechen'],defaultId:0,cancelId:1,message:'Meshboard '+version+' installieren?',detail:'Die Datei wird von '+u.host+' geladen. Meshboard schließt sich und die Installation startet.'});
+    const ask=await dialog.showMessageBox(getWindow(),{type:'question',buttons:['Installieren','Abbrechen'],defaultId:0,cancelId:1,message:'Vertexhearth '+version+' installieren?',detail:'Die Datei wird von '+u.host+' geladen. Vertexhearth schließt sich und die Installation startet.'});
     if(ask.response!==0)return{cancelled:true};
     try{const r=await net.fetch(u.href);if(!r.ok)return{error:true};const data=Buffer.from(await r.arrayBuffer());
       if(crypto.createHash('sha256').update(data).digest('hex')!==String(sha).toLowerCase())return{error:true};
-      const file=path.join(app.getPath('temp'),'Meshboard-Setup-'+version+'.exe');fs.writeFileSync(file,data);
+      const file=path.join(app.getPath('temp'),'Vertexhearth-Setup-'+version+'.exe');fs.writeFileSync(file,data);
       const failed=await shell.openPath(file);if(failed)return{error:true};setTimeout(()=>app.quit(),800);return{ok:true};
     }catch(e){return{error:true}}
   });

@@ -1,5 +1,8 @@
 # Änderungen
 
+## 3.12
+- Neuer Name Vertexhearth (früher Meshboard) und neues Logo
+
 ## 3.11
 - Statusleiste unten: FPS, Dateigröße und Anzahl live
 

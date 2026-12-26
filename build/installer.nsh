@@ -64,11 +64,26 @@
   !macroend
 
   !macro customInstall
+    # Umbenennung: alte Verknüpfungen ersetzen, bei stillem Update die Wahl des Nutzers behalten
+    ${If} ${isUpdated}
+      StrCpy $mbStart 0
+      StrCpy $mbDesk 0
+      ${If} ${FileExists} "$SMPROGRAMS\Meshboard.lnk"
+      ${OrIf} ${FileExists} "$SMPROGRAMS\Vertexhearth.lnk"
+        StrCpy $mbStart 1
+      ${EndIf}
+      ${If} ${FileExists} "$DESKTOP\Meshboard.lnk"
+      ${OrIf} ${FileExists} "$DESKTOP\Vertexhearth.lnk"
+        StrCpy $mbDesk 1
+      ${EndIf}
+    ${EndIf}
+    Delete "$SMPROGRAMS\Meshboard.lnk"
+    Delete "$DESKTOP\Meshboard.lnk"
     ${If} $mbStart == 1
-      CreateShortCut "$SMPROGRAMS\Meshboard.lnk" "$INSTDIR\${APP_EXECUTABLE_FILENAME}"
+      CreateShortCut "$SMPROGRAMS\Vertexhearth.lnk" "$INSTDIR\${APP_EXECUTABLE_FILENAME}"
     ${EndIf}
     ${If} $mbDesk == 1
-      CreateShortCut "$DESKTOP\Meshboard.lnk" "$INSTDIR\${APP_EXECUTABLE_FILENAME}"
+      CreateShortCut "$DESKTOP\Vertexhearth.lnk" "$INSTDIR\${APP_EXECUTABLE_FILENAME}"
     ${EndIf}
     # Die gewählte Sprache an das Programm weitergeben (nicht beim Update überschreiben)
     ${IfNot} ${isUpdated}
@@ -92,8 +107,10 @@
 
 !macro customUnInstall
   ${IfNot} ${isUpdated}
+    Delete "$DESKTOP\Vertexhearth.lnk"
+    Delete "$SMPROGRAMS\Vertexhearth.lnk"
+    Delete "$INSTDIR\lang.txt"
     Delete "$DESKTOP\Meshboard.lnk"
     Delete "$SMPROGRAMS\Meshboard.lnk"
-    Delete "$INSTDIR\lang.txt"
   ${EndIf}
 !macroend

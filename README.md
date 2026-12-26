@@ -1,8 +1,8 @@
-# Meshboard
+# Vertexhearth
 
 Free workflow board for 3D, texturing and drawing projects.
 
-![Meshboard board with tiles, connections, textures and folders](docs/screenshot.png)
+![Vertexhearth board with tiles, connections, textures and folders](docs/screenshot.png)
 
 ## Features
 - Tiles for tasks, connected by lines, grouped in areas
@@ -19,6 +19,6 @@ Get the latest setup file from the [Releases](../../releases) page. Windows 64-b
 This is an early version. The setup file is not code-signed, so Windows may show a warning.
 
 ## Kurz auf Deutsch
-Meshboard ist ein kostenloses Workflow-Board für 3D, Texturen und Zeichnen: Aufgaben als Kacheln, verbunden durch Wege, mit Bildern, Dateien und Zeitplan. Die Setup-Datei findest du unter [Releases](../../releases).
+Vertexhearth ist ein kostenloses Workflow-Board für 3D, Texturen und Zeichnen: Aufgaben als Kacheln, verbunden durch Wege, mit Bildern, Dateien und Zeitplan. Die Setup-Datei findest du unter [Releases](../../releases).
 
 Hinweise zum Bauen stehen in [BUILD.md](BUILD.md).

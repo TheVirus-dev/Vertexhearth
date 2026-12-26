@@ -1,7 +1,7 @@
 # Bauen und veröffentlichen
 
 ## Zum Testen bauen
-Actions → „Windows-Version bauen“ → Run workflow. Nach einigen Minuten liegt unten beim Lauf `Meshboard-Windows` zum Herunterladen.
+Actions → „Windows-Version bauen“ → Run workflow. Nach einigen Minuten liegt unten beim Lauf `Vertexhearth-Windows` zum Herunterladen.
 
 ## Veröffentlichen
 Releases → Draft a new release → neuen Tag anlegen (z. B. `v3.10.0`) → Publish release.

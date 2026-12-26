@@ -8,7 +8,7 @@ else app.whenReady().then(()=>{
   const icon=path.join(__dirname,'icon.png');
   const splash=new BrowserWindow({width:860,height:390,useContentSize:true,frame:false,resizable:false,center:true,icon,backgroundColor:'#0a1730'});
   splash.loadFile(path.join(__dirname,'splash.html'));
-  main=new BrowserWindow({width:1440,height:900,minWidth:900,minHeight:600,show:false,icon,title:'Meshboard',backgroundColor:'#05070b',webPreferences:{preload:path.join(__dirname,'preload.js'),contextIsolation:true,sandbox:true,nodeIntegration:false}});
+  main=new BrowserWindow({width:1440,height:900,minWidth:900,minHeight:600,show:false,icon,title:'Vertexhearth',backgroundColor:'#05070b',webPreferences:{preload:path.join(__dirname,'preload.js'),contextIsolation:true,sandbox:true,nodeIntegration:false}});
   const wait=new Promise(r=>setTimeout(r,2600));
   const ready=new Promise(r=>main.once('ready-to-show',r));
   // Sprache aus dem Setup als Vorgabe

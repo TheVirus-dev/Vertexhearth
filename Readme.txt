@@ -1,4 +1,4 @@
-﻿MESHBOARD - README
+﻿VERTEXHEARTH - README
 
 First steps
   The tutorial explains the main functions on first start.
@@ -13,7 +13,7 @@ Working
 
 Saving
   Ctrl+S saves the board as a .meshboard file.
-  Double-clicking that file opens Meshboard.
+  Double-clicking that file opens Vertexhearth.
 
 Problems and ideas
   Help > Feedback
