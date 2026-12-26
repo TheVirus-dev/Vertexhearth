@@ -1,3 +1,5 @@
+Doppelklick auf ein Board zeigt jetzt direkt das Board.
+
 Tag und Nacht nur noch mit Sonne und Mond, Werkzeugleiste aufgeräumt.
 
 Feedback unter Hilfe: Problem melden oder Vorschlag schicken, auch per E-Mail.
