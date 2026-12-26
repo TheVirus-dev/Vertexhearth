@@ -1,0 +1,30 @@
+name: Windows-Version bauen
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - name: Update-Quelle eintragen
+        shell: bash
+        run: sed -i "s#const UPDATE_REPO='';#const UPDATE_REPO='${GITHUB_REPOSITORY}';#" src/index.html
+      - run: npm run build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Meshboard-Windows
+          path: dist/*.exe
+      - name: Veröffentlichung anlegen
+        if: startsWith(github.ref, 'refs/tags/')
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/*.exe --title "Meshboard $GITHUB_REF_NAME" --notes-file NOTES.md || gh release upload "$GITHUB_REF_NAME" dist/*.exe --clobber

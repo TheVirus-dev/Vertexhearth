@@ -1,0 +1,64 @@
+{
+ "name": "meshboard",
+ "productName": "Meshboard",
+ "version": "3.10.0",
+ "description": "Workflow-Board für 3D",
+ "author": "Meshboard",
+ "main": "src/main.js",
+ "build": {
+  "appId": "app.meshboard.desktop",
+  "files": [
+   "src/**/*",
+   "package.json"
+  ],
+  "win": {
+   "target": [
+    {
+     "target": "nsis",
+     "arch": [
+      "x64"
+     ]
+    },
+    {
+     "target": "portable",
+     "arch": [
+      "x64"
+     ]
+    }
+   ],
+   "icon": "build/icon.ico"
+  },
+  "portable": {
+   "artifactName": "Meshboard-${version}-Portable.${ext}"
+  },
+  "electronLanguages": [
+   "de",
+   "en-US"
+  ],
+  "compression": "maximum",
+  "nsis": {
+   "oneClick": false,
+   "allowToChangeInstallationDirectory": true,
+   "artifactName": "Meshboard-Setup-${version}.exe",
+   "shortcutName": "Meshboard",
+   "perMachine": false,
+   "createDesktopShortcut": true
+  },
+  "fileAssociations": [
+   {
+    "ext": "meshboard",
+    "name": "Meshboard Board",
+    "description": "Meshboard-Board",
+    "role": "Editor"
+   }
+  ]
+ },
+ "devDependencies": {
+  "electron": "^45.8.2",
+  "electron-builder": "^26.18.0"
+ },
+ "scripts": {
+  "start": "electron .",
+  "build": "electron-builder --win --x64 --publish never"
+ }
+}
