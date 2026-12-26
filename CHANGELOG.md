@@ -1,6 +1,8 @@
 # Änderungen
 
 ## 3.12.6
+- Rechte Leiste mit Raster, Text und Farbkreis zum Anpinnen
+- Rastergröße frei von 4 bis 96 px; Umschalt + Pfeiltasten verschieben um 1 px
 - Verbindungen per Klick umfärben oder löschen, auch mit eigenen Farben aus dem Farbkreis
 - Banner: Textgröße, Ausrichtung und eigenes Bild direkt auf dem Banner
 - Status bleibt auch bei eingefärbten Kacheln sichtbar

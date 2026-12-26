@@ -14,6 +14,7 @@ Plan the whole asset in one place, from the first reference to the final deliver
 | **Tiles and paths** | Every step is a tile with checklists, notes, status, person, software and date. Colored paths show what builds on what. |
 | **Areas and team** | Group tiles into named areas, assign team members with their own colors. |
 | **Images and textures** | Drag images from your PC, set map types, stack the maps of one material, add notes and versions. |
+| **Tool panels** | Grid size (4–96 px), text formatting and color wheel in a dock on the right; pin what you want to keep open. |
 | **Reference window** | Keeps your references on top of your 3D software. |
 | **Timeline** | Built from your tiles, with dependencies, milestones and days off. Export as image or PDF. |
 | **Templates** | Start from a ready-made pipeline or save your own. |
