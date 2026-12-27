@@ -3,9 +3,9 @@
 <p align="center"><b>A free workflow board for 3D, texturing and drawing projects.</b><br>
 Plan the whole asset in one place, from the first reference to the final delivery.</p>
 
-<p align="center"><a href="../../releases/latest"><b>Download for Windows</b></a> · <a href="#kurz-auf-deutsch">Deutsch</a></p>
+<p align="center"><a href="../../releases/latest"><b>Download for Windows</b></a> · <a href="https://youtu.be/PFyz925v0u0">Video</a> · <a href="#kurz-auf-deutsch">Deutsch</a></p>
 
-![The Vertexhearth board with tiles, connections, textures and folders](docs/board-en.webp)
+[![Watch the Vertexhearth video on YouTube (1:30)](docs/video-en.webp)](https://youtu.be/PFyz925v0u0)
 
 ## What it does
 
@@ -93,6 +93,7 @@ Vertexhearth (formerly Meshboard) is developed with the help of AI (Claude by An
 
 Vertexhearth ist ein kostenloses Workflow-Board für 3D, Texturen und Zeichnen. Jeder Arbeitsschritt ist eine Kachel, Verbindungswege zeigen die Reihenfolge. Bilder, Texturen und Dateien liegen direkt an der Aufgabe, und aus den Kacheln entsteht eine Timeline.
 
+- **Video:** [Vorstellung auf YouTube](https://youtu.be/PFyz925v0u0) (1:30 Minuten).
 - **Herunterladen:** unter [Releases](../../releases/latest) die Setup- oder Portable-Datei wählen.
 - **Windows-Warnung:** „Weitere Informationen“, dann „Trotzdem ausführen“.
 - **Deine Daten:** bleiben auf deinem PC, kein Konto nötig.
