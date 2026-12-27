@@ -1,7 +1,7 @@
 {
  "name": "meshboard",
  "productName": "Vertexhearth",
- "version": "3.13.0",
+ "version": "3.14.0",
  "description": "Workflow-Board für 3D",
  "author": "Vertexhearth",
  "main": "src/main.js",

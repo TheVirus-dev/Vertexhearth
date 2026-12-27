@@ -18,8 +18,17 @@ Plan the whole asset in one place, from the first reference to the final deliver
 | **Tool panels** | Grid size (4–96 px), text formatting and color wheel in a dock on the right; pin what you want to keep open. |
 | **Reference window** | Keeps your references on top of your 3D software. |
 | **Timeline** | Built from your tiles, with dependencies, milestones and days off. Export as image or PDF. |
-| **Templates** | Start from a ready-made pipeline or save your own. |
+| **Templates and examples** | Start from a ready-made pipeline, open one of three filled-in example boards, or save your own template. |
 | **More** | Folders, drawing, text boxes, search, tabs, focus mode, dark and light mode, English and German. |
+
+### Example boards
+Three filled-in boards are built in: a game asset, a character and a team project. Open one from the start window and replace the content with your own.
+
+![Example board for a game asset](docs/example-asset-en.webp)
+
+| Character | Team |
+|---|---|
+| ![Example board for a character](docs/example-character-en.webp) | ![Example board for a team](docs/example-team-en.webp) |
 
 ### Timeline
 ![Timeline with bars, dependencies and a milestone](docs/timeline-en.webp)

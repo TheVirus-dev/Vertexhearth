@@ -3,6 +3,7 @@
 Erste Schritte
   Beim ersten Start erklärt das Tutorial die wichtigsten Funktionen.
   Du findest es später unter Hilfe > Tutorial.
+  Im Startfenster gibt es drei Beispiel-Boards zum Ansehen.
 
 Arbeiten
   Kachel anlegen:        links unter "Einfügen", Alt+E oder Strg+K

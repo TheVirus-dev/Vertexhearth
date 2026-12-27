@@ -1,5 +1,10 @@
 # Änderungen
 
+## 3.14.0
+- Drei Beispiel-Boards im Startfenster: Spiel-Asset, Charakter und Team, auf Deutsch und Englisch
+- Behoben: Das Team der Einführung fehlte, wenn schon ein anderes Board offen war
+- Behoben: Statuszähler auf der Hauptkachel wird jetzt übersetzt
+
 ## 3.13.0
 - T legt direkt ein Textfeld an; neue Texteinstellungen (Abstände, Ecken, Hintergrund, Rahmen, Schatten, Blocksatz, Hoch/Tief, Einzug)
 - Farbpinsel und Radierer: Farbe wählen und Elemente anklicken

@@ -3,6 +3,7 @@
 First steps
   The tutorial explains the main functions on first start.
   You find it again under Help > Tutorial.
+  The start window has three example boards to explore.
 
 Working
   Add a tile:          "Insert" on the left, Alt+E or Ctrl+K
